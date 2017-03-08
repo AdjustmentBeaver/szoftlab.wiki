@@ -2,6 +2,7 @@
 
 ## Jelenleg WIP
 - [Szkeleton tervezése](https://github.com/AdjustmentBeaver/szoftlab/wiki/05.-Szkeleton-tervezése)
+
 ## Eddig leadott munkák
 - [Követelmény, projekt, funkcionalitás](/AdjustmentBeaver/szoftlab/wiki/02.-Követelmény,-projekt,-funkcionalitás)
 - [Analízis modell kidolgozása 1.](/AdjustmentBeaver/szoftlab/wiki/03.-Analízis-modell-kidolgozása-1.)
