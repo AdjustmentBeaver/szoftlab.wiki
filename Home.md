@@ -1,5 +1,4 @@
-#Szoftver Projekt Labor 2017 wiki oldal
-
+# Szoftver Projekt Labor 2017 wiki oldal
 ## Jelenleg WIP
 - [Szkeleton](/AdjustmentBeaver/szoftlab/wiki/06.-Szkeleton)
 
