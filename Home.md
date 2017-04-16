@@ -1,6 +1,6 @@
 # Szoftver Projekt Labor 2017 wiki oldal
 ## Jelenleg WIP
-- [Prototípus terv](/AdjustmentBeaver/szoftlab/wiki/08.-R%C3%A9szletes-tervek)
+- [Prototípus](/AdjustmentBeaver/szoftlab/wiki/10.-Protot%C3%ADpus)
 
 ## Eddig leadott munkák
 - [Követelmény, projekt, funkcionalitás](/AdjustmentBeaver/szoftlab/wiki/02.-Követelmény,-projekt,-funkcionalitás)
@@ -9,6 +9,7 @@
 - [Szkeleton tervezése](/AdjustmentBeaver/szoftlab/wiki/05.-Szkeleton-tervezése)
 - [Szkeleton](/AdjustmentBeaver/szoftlab/wiki/06.-Szkeleton)
 - [Prototípus koncepciója](/AdjustmentBeaver/szoftlab/wiki/07.-Protot%C3%ADpus-koncepci%C3%B3ja)
+- [Prototípus terv](/AdjustmentBeaver/szoftlab/wiki/08.-R%C3%A9szletes-tervek)
 
 ## Csapat
 ### Honlap
